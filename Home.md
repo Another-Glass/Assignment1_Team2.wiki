@@ -25,10 +25,6 @@
 
 **[게시글 검색 조회](https://github.com/Another-Glass/Assignment1_Team1/wiki/2-6.-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EA%B2%80%EC%83%89-%EC%A1%B0%ED%9A%8C)**
 
-```
-|__ 입력값 확인
-```
-
 <br>
 
 ## 댓글
